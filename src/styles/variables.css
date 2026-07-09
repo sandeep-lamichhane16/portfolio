@@ -1,0 +1,64 @@
+:root {
+  /* Common variables */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-heading: 'Inter', var(--font-sans);
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --accent-start: #4f46e5; /* Electric Indigo */
+  --accent-end: #7c3aed; /* Violet */
+  --accent-gradient: linear-gradient(135deg, var(--accent-start) 0%, var(--accent-end) 100%);
+  
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  
+  --glow-intensity: 20px;
+}
+
+/* Dark Theme (Default) */
+[data-theme="dark"] {
+  --background: #0d0d0d;
+  --surface: #151515;
+  --card: #1b1b1b;
+  --card-hover: #222222;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.16);
+  --text-primary: #ffffff;
+  --text-secondary: #a3a3a3; /* Neutrals-400 */
+  --text-muted: #737373; /* Neutrals-500 */
+  --glow-color: rgba(79, 70, 229, 0.15);
+  --navbar-bg: rgba(13, 13, 13, 0.75);
+  --input-bg: #121212;
+  --terminal-bg: #121212;
+  --terminal-bar: #1c1c1c;
+  --terminal-text: #34d399; /* Emerald-400 */
+  --shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  --accent-glow: 0 0 40px rgba(79, 70, 229, 0.25);
+}
+
+/* Light Theme */
+[data-theme="light"] {
+  --background: #fafafa;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-hover: #f5f5f5;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-hover: rgba(0, 0, 0, 0.16);
+  --text-primary: #0f172a; /* Slate-900 */
+  --text-secondary: #475569; /* Slate-600 */
+  --text-muted: #94a3b8; /* Slate-400 */
+  --glow-color: rgba(79, 70, 229, 0.08);
+  --navbar-bg: rgba(250, 250, 250, 0.75);
+  --input-bg: #f1f5f9;
+  --terminal-bg: #0f172a; /* Terminal stays dark for coding vibe */
+  --terminal-bar: #1e293b;
+  --terminal-text: #38bdf8; /* Sky-400 */
+  --shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  --accent-glow: 0 0 40px rgba(79, 70, 229, 0.15);
+}
